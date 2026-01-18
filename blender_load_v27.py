@@ -9,6 +9,7 @@ How to use:
 5. Click "Run Script" (or press Alt+P)
 """
 
+
 import bpy
 import os
 import glob
